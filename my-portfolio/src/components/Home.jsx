@@ -316,7 +316,7 @@ export default function Home() {
           {/* STATS */}
           <div className="mt-8 flex justify-center md:justify-start gap-8">
             {[
-              { label: "Projects", value: "10+" },
+              { label: "Projects", value: "5+" },
               { label: "Tech Stack", value: "15+" },
               // { label: "Experience", value: "3+ yrs" },
             ].map((s) => (

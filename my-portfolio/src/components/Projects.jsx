@@ -20,7 +20,7 @@ const projects = [
     pros: ["Fast response time", "Low memory usage", "High accuracy"],
     future: ["Add multi-language voice support", "Add personal recommendations", "Add background task scheduling"],
     code: "https://github.com/aarchii793/AI-Virtual-Assistant",
-    live: "#",
+    live: "https://ai-virtual-assistant-aux3.onrender.com",
   },
   {
     title: "URL Shortener (MERN + Authentication)",
@@ -36,8 +36,8 @@ const projects = [
     ],
     pros: ["Fast", "Secure", "Scalable architecture"],
     future: ["Add QR code generator", "Admin analytics dashboard", "Developer API keys"],
-    code: "https://github.com/aarchii793/URL-Shortener",
-    live: "#",
+    code: "https://github.com/aarchii793/URL-Shortner",
+    live: "https://url-shortner-5blr.onrender.com",
   },
   {
   title: "FocusFlow – Task Management App",
@@ -63,8 +63,8 @@ const projects = [
     "Drag-and-drop task reordering",
     "Cloud database integration",
   ],
-  code: "#",
-  live: "https://www.youtube.com/watch?v=QqTfFHzmxi0",
+  code: "https://github.com/aarchii793/FocusFlow",
+  live: "https://focusflow-3gq9.onrender.com",
 },
 
   {
@@ -82,7 +82,7 @@ const projects = [
     pros: ["Production backend", "Responsive UI", "Secure auth"],
     future: ["3D tours", "Mortgage calculator", "Real-time bidding"],
     code: "https://github.com/aarchii793/real-estate-market-place",
-    live: "#",
+    live: "https://real-estate-market-place-ftog.onrender.com",
   },
   {
     title: "AI Fitness Coach",
@@ -93,8 +93,8 @@ const projects = [
     features: ["Chat-based AI", "Workout generator", "Diet planner", "User dashboard"],
     pros: ["Interactive UI", "Accurate ML predictions"],
     future: ["Smartwatch sync", "Calorie tracker", "Progress visualisation"],
-    code: "#",
-    live: "#",
+    code: "https://github.com/aarchii793/fitness",
+    live: "https://fitness-three-peach.vercel.app/",
   },
   {
     title: "Prescripto – Appointment App",
@@ -110,21 +110,21 @@ const projects = [
     ],
     pros: ["Clean UI", "Easy flow", "Secure APIs"],
     future: ["Payments", "Video consultations", "AI suggestions"],
-    code: "#",
+    code: "https://github.com/aarchii793/Prescipto",
     live: "#",
   },
-  {
-    title: "Weather App",
-    desc: "Real-time weather data with weekly forecast.",
-    fullDesc:
-      "A weather forecasting app using OpenWeather API. Shows humidity, wind, UV index, and weekly forecast.",
-    tech: ["React", "OpenWeather API", "Tailwind"],
-    features: ["City search", "Location auto-detect", "7-day forecast", "Weather insights"],
-    pros: ["Fast", "Minimal UI", "Accurate API"],
-    future: ["Alerts", "Radar view", "Air quality dashboard"],
-    code: "#",
-    live: "#",
-  },
+  // {
+  //   title: "Weather App",
+  //   desc: "Real-time weather data with weekly forecast.",
+  //   fullDesc:
+  //     "A weather forecasting app using OpenWeather API. Shows humidity, wind, UV index, and weekly forecast.",
+  //   tech: ["React", "OpenWeather API", "Tailwind"],
+  //   features: ["City search", "Location auto-detect", "7-day forecast", "Weather insights"],
+  //   pros: ["Fast", "Minimal UI", "Accurate API"],
+  //   future: ["Alerts", "Radar view", "Air quality dashboard"],
+  //   code: "#",
+  //   live: "#",
+  // }, 
 ];
 
 export default function Projects() {
